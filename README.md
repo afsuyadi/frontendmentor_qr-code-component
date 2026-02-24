@@ -2,6 +2,8 @@
 
 ![Design preview for the QR code component coding challenge](./preview.jpg)
 
+[Visit The Deployed Project by me](https://frontendmentor-afsuyadi-project-qrcode.pages.dev/)
+
 ## Welcome! 👋
 
 Thanks for checking out this front-end coding challenge.
