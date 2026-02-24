@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- displays site properly based on user's device -->
+
+  <link rel="icon" type="image/png" sizes="32x32" href="./images/favicon-32x32.png">
+  
+  <title>Frontend Mentor | QR code component</title>
+
+  <!-- Feel free to remove these styles or customise in your own stylesheet 👍 -->
+  <style>
+    .background {background-color: rgb(207, 230, 242);}
+    .attribution { font-size: 11px; text-align: center; }
+    .attribution a { color: hsl(228, 45%, 44%); }
+    .wrapper {
+      display:flex;
+      justify-content:center;
+      align-items:center;
+      height:100vh;
+      
+    }
+    .container {     
+      text-align:center;
+      vertical-align:middle;
+      margin:100px;
+      border-radius:15px;
+      background-color: white;
+      width:250px;
+      height:450px;
+      padding:15px;
+      padding-bottom:1px;
+
+    }
+    .qr-image {
+      border-radius:15px;
+      width:250px;
+      height:250px;
+    }
+    .container-text {
+      width:220px;
+      margin: 0 auto;
+      margin-top:30px;
+    }
+    #title {
+      font-size:9px;
+      color:rgb(46, 46, 46);
+    }
+    #description {
+      font-size:15px;
+      color:gray;
+    }
+  </style>
+</head>
+<body class="background">
+  <div class="wrapper">
+     <div class="container">
+      <div id="qrcode">
+        <img src="./images/image-qr-code.png" class="qr-image"/>
+      </div>
+      <div class="container-text">
+        <div id="title">
+        <h1>Improve your front-end skills by building projects</h1>
+      </div>
+      <div id="description">
+        <p>Scan the QR code to visit Frontend Mentor and take your coding skills to the next level</p>
+      </div>
+    </div>    
+  </div>
+  </div>
+  <div class="attribution">
+    Challenge by <a href="https://www.frontendmentor.io?ref=challenge" target="_blank">Frontend Mentor</a>. 
+    Coded by <a href="#">afsuyadi</a>.
+  </div>
+</body>
+</html>
